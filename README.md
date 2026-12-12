@@ -6,6 +6,9 @@
 
 <sup>1</sup>NIMISHES Lab, Dhaka, Bangladesh
 
+*AAAIW 2027 · 2nd International Workshop on Neuro for AI & AI for Neuro: Towards Multi-Modal Natural Intelligence*
+
+![AAAIW 2027](https://img.shields.io/badge/AAAIW-2027-1f6feb.svg)
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white)
 ![PyTorch 2.8](https://img.shields.io/badge/PyTorch-2.8-EE4C2C.svg?logo=pytorch&logoColor=white)
 
@@ -193,11 +196,14 @@ under an explicit observation model, not about neurophysiological causes, and it
 
 ## Citation
 
+If you find this work useful, please cite:
+
 ```bibtex
-@misc{shovo2026neurostate,
-  title  = {NeuroState: Robust Attribution of Neural Context Transitions under Delayed and Unreliable EEG--fMRI Observations},
-  author = {Shovo, Md Shihabul Islam and Paul, Nishi Kanta},
-  year   = {2026}
+@inproceedings{shovo2027neurostate,
+  title     = {NeuroState: Robust Attribution of Neural Context Transitions under Delayed and Unreliable EEG--fMRI Observations},
+  author    = {Shovo, Md Shihabul Islam and Paul, Nishi Kanta},
+  booktitle = {2nd International Workshop on Neuro for AI \& AI for Neuro: Towards Multi-Modal Natural Intelligence},
+  year      = {2027}
 }
 ```
 
